@@ -15,14 +15,6 @@ Go · Python · Linux
 
 ---
 
-### About
-
-Backend developer interested in building practical software, Linux utilities, automation, and open-source tools.
-
-Currently learning and working with Go, Python, Linux, and DevOps technologies.
-
----
-
 ### Projects
 
 - [GoWeather](https://github.com/SMHO179/GoWeather) — A weather application written in Go.
