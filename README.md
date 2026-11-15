@@ -1,3 +1,4 @@
+
 <div align="left" dir="ltr">
 
 ```text
@@ -12,19 +13,42 @@ Backend Developer
 Go · Python · Linux
 ```
 
-Building tools, automation, and open-source projects.
+---
+
+### About
+
+Backend developer interested in building practical software, Linux utilities, automation, and open-source tools.
+
+Currently learning and working with Go, Python, Linux, and DevOps technologies.
 
 ---
 
 ### Projects
 
-- [GoWeather](https://github.com/SMHO179/GoWeather) — Weather app written in Go.
-- [Password Manager](https://github.com/SMHO179/Password-Manager) — Python & SQLite.
+- [GoWeather](https://github.com/SMHO179/GoWeather) — A weather application written in Go.
+- [Password Manager](https://github.com/SMHO179/Password-Manager) — A password manager built with Python and SQLite.
 
 ---
 
-### Stack
+### Tech Stack
 
-`Go` `Python` `Linux` `Bash` `Docker` `Git` `Vim`
+`Go` `Python` `Linux` `Bash` `Docker` `Git` `Vim` `neovim`
+
+---
+
+### Blog
+
+[Visit my blog](https://s-mohammad-molanezhad.vercel.app/blog)
+
+---
+
+### Connect
+
+- **Website:** [s-mohammad-molanezhad.vercel.app](https://s-mohammad-molanezhad.vercel.app)
+- **Mastodon:** [@SMHO179@mastodon.social](https://mastodon.social/@SMHO179)
+- **Email:** [SMHO11@protonmail.com](mailto:SMHO11@protonmail.com)
+
+---
+
 
 </div>
