@@ -1,5 +1,4 @@
-
-<div align="left" dir="ltr">
+ <div align="left" dir="ltr">
 
 ```text
   _____ __  __ _    _  ____  __ ______ ___  
@@ -8,23 +7,42 @@
  \___ \| |\/| |  __  | |  | || |  / / \__, |
  ____) | |  | | |  | | |__| || | / /    / / 
 |_____/|_|  |_|_|  |_|\____/ |_|/_/    /_/  
-                                      
-Backend Developer
-Go · Python · Linux
+
+Aspiring DevOps Engineer
+Go · Python · Linux · Networking
 ```
+
+I'm a programming enthusiast interested in **DevOps, Linux, and open-source software**.
+
+I enjoy exploring operating systems, networking, and building practical software with Go and Python. Currently learning the fundamentals of DevOps and modern infrastructure.
 
 ---
 
 ### Projects
 
 - [GoWeather](https://github.com/SMHO179/GoWeather) — A weather application written in Go.
-- [Password Manager](https://github.com/SMHO179/Password-Manager) — A password manager built with Python and SQLite.
+- [Password Manager](https://github.com/SMHO179/Password-Manager) — A local password manager built with Python and SQLite.
 
 ---
 
 ### Tech Stack
 
-`Go` `Python` `Linux` `Bash` `Docker` `Git` `Vim` `neovim`
+`Go` `Python` `Linux` `Bash` `Git` `Vim` `Neovim`
+
+---
+
+### Currently Learning
+
+- Linux System Administration
+- Networking Fundamentals
+- DevOps Fundamentals
+- Go Programming
+
+---
+
+### Interests
+
+`DevOps` `Linux` `Open Source` `Self-hosting` `Systems Programming`
 
 ---
 
@@ -36,7 +54,7 @@ Go · Python · Linux
 
 ### Connect
 
-- **Website:** [s-mohammad-molanezhad.vercel.app](https://s-mohammad-molanezhad.vercel.app)
+- **Website:** [s-mohammad-molanezhad.vercel.app](https://s-mohammad-mohammad-molanezhad.vercel.app)
 - **Mastodon:** [@SMHO179@mastodon.social](https://mastodon.social/@SMHO179)
 - **Email:** [SMHO11@protonmail.com](mailto:SMHO11@protonmail.com)
 
