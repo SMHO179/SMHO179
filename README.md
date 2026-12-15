@@ -47,6 +47,18 @@ I enjoy exploring operating systems, networking, and building practical software
 
 ---
 
+### Identity
+
+```text
+Name:     SMohammad-Molanezhad
+Hex:      23534D6F68616D6D61642D4D6F6C616E656A686164
+
+Username: SMHO179
+Hex:      534D484F313739
+```
+
+---
+
 ### Blog
 
 [Visit my blog](https://s-mohammad-molanezhad.vercel.app/blog)
