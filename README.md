@@ -89,14 +89,7 @@ Username: SMHO179
 Hex:      534D484F313739
 ```
 
----
 
-<div align="center">
 
-```text
-$ echo "Keep learning. Keep building."
-```
-
-</div>
 
 </div>
